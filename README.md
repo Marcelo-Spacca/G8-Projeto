@@ -170,26 +170,6 @@ Cada linha da tabela é uma **coleção** do Firestore (`usuarios`, `turmas`, `m
 
 **Requisitos:** Python 3.11+, **Node.js 20+** (para compilar o front-end), internet e uma conta Google (para o Firebase).
 
-### Ver funcionando em 2 minutos (sem Firebase)
-
-O modo demonstração usa um banco só na memória, já com dados de exemplo. Nada é gravado e tudo some ao fechar.
-
-```bash
-# 1. dependências do servidor (Windows; no Linux/macOS use: source .venv/bin/activate)
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-
-# 2. compilar o front-end (uma vez, e de novo quando mudar algo em frontend/)
-cd frontend
-npm install
-npm run build
-cd ..
-
-# 3. subir a demonstração e abrir http://127.0.0.1:8000
-python -m scripts.demo
-```
-
 ### Rodar do zero com o Firebase
 
 ```bash
